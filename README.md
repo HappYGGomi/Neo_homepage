@@ -9,6 +9,14 @@
 - **Tailwind CSS** - 유틸리티 기반 CSS
 - **React 19** - 최신 React 버전
 
+## 주요 기능
+
+- ✨ 인터랙티브 디자인 (마우스 추적, 파티클 효과, 3D 카드)
+- 📱 완전 반응형 디자인
+- 🎨 현대적인 UI/UX
+- ⚡ 스크롤 애니메이션 및 진행 표시
+- 🌈 그라데이션 텍스트 효과
+
 ## 시작하기
 
 ### 설치
@@ -41,12 +49,29 @@ npm start
 
 로고 이미지 파일(`logo.png`)을 `public` 폴더에 추가해주세요.
 
-## 주요 기능
+## GitHub 배포
 
-- 반응형 디자인 (모바일, 태블릿, 데스크톱 지원)
-- 부드러운 스크롤 애니메이션
-- 모던한 UI/UX 디자인
-- SEO 최적화
+### 첫 배포
+
+1. GitHub Personal Access Token 생성:
+   - GitHub Settings > Developer settings > Personal access tokens > Tokens (classic)
+   - `repo` 권한 선택하여 토큰 생성
+
+2. 원격 레포지토리 설정:
+   ```bash
+   git remote set-url origin https://YOUR_TOKEN@github.com/ggomiabba-lab/Neo_Homepage.git
+   ```
+
+3. 코드 푸시:
+   ```bash
+   git push -u origin main
+   ```
+
+또는 SSH 키를 사용하는 경우:
+```bash
+git remote set-url origin git@github.com:ggomiabba-lab/Neo_Homepage.git
+git push -u origin main
+```
 
 ## 프로젝트 구조
 
